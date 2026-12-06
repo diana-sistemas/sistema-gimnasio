@@ -1,1 +1,2 @@
-# sistema-gimnasioSistema de gestion para gimnasios
+# sistema-gimnasio
+Sistema de gestion para gimnasios
